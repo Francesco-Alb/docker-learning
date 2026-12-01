@@ -8,6 +8,7 @@ __pycache__/
 
 # IDE
 .vscode/
+.ignore/
 
 # OS
 .DS_Store
