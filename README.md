@@ -11,9 +11,9 @@ The goal is to develop a practical understanding of Docker and containerisation 
 | Project              | Description                       | Concepts                            |
 | -------------------- | --------------------------------- | ----------------------------------- |
 | [`01-hello-docker`](./01-hello-docker/)    | Minimal Python application        | Images, containers, Dockerfile      |
-<!-- | `02-python-cli`      | Text-processing CLI application   | Volumes, file access                |
-| `03-flask-todo`      | Simple web-based TODO application | Ports, web applications             |
-| `04-flask-postgres`  | TODO application with PostgreSQL  | Docker Compose, networks, volumes   |
+| [`02-python-cli`](./02-python-cli)      | Text-processing CLI application   | Volumes, file access                |
+| [`03-flask-todo`](./03-flask-todo)      | Simple web-based TODO application | Ports, web applications             |
+<!-- | `04-flask-postgres`  | TODO application with PostgreSQL  | Docker Compose, networks, volumes   |
 | `05-fastapi-service` | Simple text-processing API        | API services, environment variables | -->
 
 ## Tools
