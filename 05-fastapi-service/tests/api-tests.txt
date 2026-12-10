@@ -1,0 +1,7 @@
+{
+  "text": "Docker makes applications easier to package. FastAPI makes it easy to build APIs!"
+}
+
+{
+    "text": "Docker makes applications easier to package."
+}
