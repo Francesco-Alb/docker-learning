@@ -1,0 +1,20 @@
+
+{
+    "name": "Research Workflow",
+    "build": {
+        "dockerfile": "../Dockerfile",
+        "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter"
+            ]
+        }
+    },
+    "containerEnv": {
+        "UV_PROJECT_ENVIRONMENT": "/opt/venv"
+    },
+    "postCreateCommand": "uv sync --frozen --no-dev"
+}
